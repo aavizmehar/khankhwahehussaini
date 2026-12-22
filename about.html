@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Khanqah-e-Hussaini, Jalore Sharif</title>
+    <meta name="description" content="Khanqah-e-Hussaini, Jalore Sharif: a Sufi spiritual centre in Jalore, Rajasthan. Prayer times, Mehfil-e-Qawwali, family counselling and community welfare through Panjtan Pak Seva Samiti.">
+    <meta name="theme-color" content="#064e3b">
+    <meta property="og:title" content="About | Khanqah-e-Hussaini, Jalore Sharif">
+    <meta property="og:description" content="Sufi spiritual centre and community service in Jalore, Rajasthan.">
+    <meta property="og:image" content="photos/ali-logo-1024x1024.webp">
+    <link rel="icon" href="photos/ali-logo-1024x1024.webp">
+    
+    <!-- Google Fonts: Plus Jakarta Sans (English), Noto Sans Devanagari (Hindi), Noto Nastaliq Urdu & Amiri (Urdu/Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Crisp Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="assets/tailwind.css">
+
+    <style>
+        /* Base typography & transitions */
+        body {
+            background-color: #faf8f5;
+            color: #1c1917;
+            transition: all 0.25s ease;
+        }
+
+        /* Urdu Typography & RTL Refinements */
+        html[lang="ur"] body {
+            font-family: 'Noto Nastaliq Urdu', 'Amiri', serif;
+            line-height: 2.15;
+        }
+        html[lang="ur"] h1, html[lang="ur"] h2, html[lang="ur"] h3, html[lang="ur"] h4 {
+            line-height: 1.9;
+        }
+        html[lang="ur"] .urdu-tight {
+            line-height: 1.75;
+        }
+
+        /* Subtle Islamic Geometric Pattern Overlay */
+        .islamic-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d97706' fill-opacity='0.08'%3E%3Cpath d='M30 0l8.66 15H55l-8.66 15L55 45H38.66L30 60l-8.66-15H5l8.66-15L5 15h16.34L30 0zm0 11.55L24.23 21.5H12.68l5.77 10-5.77 10h11.55L30 51.45l5.77-9.95h11.55l-5.77-10 5.77-10H35.77L30 11.55z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .islamic-pattern-light {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23064e3b' fill-opacity='0.04'%3E%3Cpath d='M30 0l8.66 15H55l-8.66 15L55 45H38.66L30 60l-8.66-15H5l8.66-15L5 15h16.34L30 0zm0 11.55L24.23 21.5H12.68l5.77 10-5.77 10h11.55L30 51.45l5.77-9.95h11.55l-5.77-10 5.77-10H35.77L30 11.55z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Arch Shape Accents */
+        .sufi-arch {
+            border-radius: 9999px 9999px 1.25rem 1.25rem;
+        }
+
+        /* Anchors clear the fixed top bars */
+        section[id] { scroll-margin-top: 7.5rem; }
+        .prog-art { background: linear-gradient(135deg, rgba(2,44,34,.92), rgba(6,78,59,.85)), url("photos/pattern-1.png"); background-size: cover, 220px; }
+        .guide-bg { background: linear-gradient(180deg, rgba(250,248,245,.94), rgba(250,248,245,.94)), url("photos/pattern-1.png"); background-size: cover, 260px; }
+        .hero-photo { background-image: linear-gradient(135deg, rgba(2,44,34,.93), rgba(6,78,59,.88) 55%, rgba(4,120,87,.80)), url("photos/backgroud-photo.webp"); background-size: cover; background-position: center; }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf8f5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #064e3b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d97706;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-200 selection:text-emerald-950">
+
+<!-- ==================== 1. TOP UTILITY BAR & LANGUAGE SWITCHER ==================== -->
+    <div id="site-top" class="sticky top-0 z-50 shadow-md">
+    <div class="bg-emeraldDark text-stone-200 text-xs sm:text-sm border-b border-emerald-800/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-row items-center justify-between gap-2.5">
+            
+            <!-- Contact & Location Info -->
+            <div class="hidden md:flex items-center gap-x-5 text-stone-300">
+                <a href="mailto:care@khanqahehussaini.org" class="hover:text-amber-400 transition flex items-center gap-1.5" dir="ltr">
+                    <i class="fa-solid fa-envelope text-amber-400"></i>
+                    <span>care@khanqahehussaini.org</span>
+                </a>
+                <a href="tel:01169320151" class="hover:text-amber-400 transition flex items-center gap-1.5" dir="ltr">
+                    <i class="fa-solid fa-phone text-amber-400"></i>
+                    <span>011-69320151</span>
+                </a>
+                <span class="hidden md:flex items-center gap-1.5 text-stone-300">
+                    <i class="fa-solid fa-location-dot text-amber-400"></i>
+                    <span data-i18n="top_location">Suncity Colony, Keshavna Road, Jalore, Rajasthan</span>
+                </span>
+            </div>
+
+            <!-- Right Side: Social Links & Prominent 3-Way Language Switcher -->
+            <div class="flex items-center justify-between md:justify-end w-full md:w-auto gap-4">
+                <!-- Social Icons -->
+                <div class="flex items-center gap-3 text-stone-300" dir="ltr">
+                    <a href="https://www.youtube.com/@Khanqah-e-hussaini" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="hover:text-amber-400 transition">
+                        <i class="fa-brands fa-youtube text-base"></i>
+                    </a>
+                    <a href="https://www.instagram.com/khankah_a_hussaini/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="hover:text-amber-400 transition">
+                        <i class="fa-brands fa-instagram text-base"></i>
+                    </a>
+                    <a href="https://www.facebook.com/people/Khanqah-E-Hussaini/61579369468225/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="hover:text-amber-400 transition">
+                        <i class="fa-brands fa-facebook text-base"></i>
+                    </a>
+                    <a href="https://wa.me/919001068745" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="hover:text-amber-400 transition">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                    </a>
+                </div>
+
+                <!-- 3-Way Language Switcher Pill -->
+                <div class="bg-emerald-950/90 border border-amber-500/40 rounded-full p-1 flex items-center shadow-inner" role="group" aria-label="Language Selector">
+                    <button onclick="setLanguage('en')" id="btn-lang-en" class="lang-btn px-3 py-1 rounded-full text-xs font-semibold transition-all duration-200 bg-amber-500 text-emerald-950 shadow">
+                        English
+                    </button>
+                    <button onclick="setLanguage('hi')" id="btn-lang-hi" class="lang-btn px-3 py-1 rounded-full text-xs font-semibold transition-all duration-200 text-stone-200 hover:text-amber-300">
+                        हिंदी
+                    </button>
+                    <button onclick="setLanguage('ur')" id="btn-lang-ur" class="lang-btn px-3.5 py-1 rounded-full text-xs font-semibold transition-all duration-200 text-stone-200 hover:text-amber-300 font-urdu">
+                        اردو
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 2. STICKY NAVBAR ==================== -->
+    <header class="bg-ivoryCard/95 backdrop-blur-md border-b border-stone-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                
+                <!-- Brand Logo & Title -->
+                <a href="index.html" class="flex items-center gap-2 sm:gap-3 group min-w-0">
+                    <!-- Custom Sufi Emblem SVG -->
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0">
+                       <img src="photos/ali-logo-1024x1024.webp" alt="Khanqah-e-Hussaini logo" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <span class="block text-base sm:text-xl font-bold text-emeraldDeep tracking-tight urdu-tight" data-i18n="brand_name">
+                            Khanqah-e-Hussaini
+                        </span>
+                        <span class="hidden sm:block text-xs font-medium text-amber-700 urdu-tight" data-i18n="brand_sub">
+                            Jalore Sharif • Panjtan Pak Seva Samiti
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden xl:flex items-center gap-6 text-sm font-semibold text-stone-700">
+                    <a href="index.html" class="hover:text-emeraldDeep transition" data-i18n="nav_home">Home</a>
+                    <a href="about.html" class="hover:text-emeraldDeep transition" data-i18n="nav_about">About</a>
+                    <a href="about.html#guide" class="hover:text-emeraldDeep transition" data-i18n="nav_guide">Our Guide</a>
+                    <a href="index.html#timings" class="hover:text-emeraldDeep transition" data-i18n="nav_timings">Prayer Timings</a>
+                    <a href="index.html#services" class="hover:text-emeraldDeep transition" data-i18n="nav_services">Services</a>
+                    <a href="programs.html" class="hover:text-emeraldDeep transition" data-i18n="nav_programs">Programs & Events</a>
+                    <a href="gallery.html" class="hover:text-emeraldDeep transition" data-i18n="nav_gallery">Gallery</a>
+                    <a href="contact.html" class="hover:text-emeraldDeep transition" data-i18n="nav_contact">Contact</a>
+                </nav>
+
+                <!-- Action CTA & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="donate.html" class="whitespace-nowrap bg-gradient-to-r from-amber-600 to-amber-700 hover:from-amber-700 hover:to-amber-800 text-white font-semibold text-xs sm:text-sm px-3 sm:px-5 py-2 rounded-full shadow-md hover:shadow-lg transition flex items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                        <span data-i18n="nav_donate">Donate Now</span>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button onclick="toggleMobileMenu()" class="xl:hidden shrink-0 p-2 rounded-xl text-emeraldDeep hover:bg-emerald-50 border border-stone-200 transition" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-xl" id="mobile-menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden xl:hidden max-h-[65vh] overflow-y-auto bg-white border-t border-stone-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="index.html" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-stone-700 hover:bg-emerald-50 hover:text-emeraldDeep font-semibold" data-i18n="nav_home">Home</a>
+            <a href="about.html" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-stone-700 hover:bg-emerald-50 hover:text-emeraldDeep font-semibold" data-i18n="nav_about">About</a>
+            <a href="about.html#guide" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-stone-700 hover:bg-emerald-50 hover:text-emeraldDeep font-semibold" data-i18n="nav_guide">Our Guide</a>
+            <a href="index.html#timings" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-stone-700 hover:bg-emerald-50 hover:text-emeraldDeep font-semibold" data-i18n="nav_timings">Prayer Timings</a>
+            <a href="index.html#services" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-stone-700 hover:bg-emerald-50 hover:text-emeraldDeep font-semibold" data-i18n="nav_services">Services</a>
+            <a href="programs.html" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-stone-700 hover:bg-emerald-50 hover:text-emeraldDeep font-semibold" data-i18n="nav_programs">Programs & Events</a>
+            <a href="gallery.html" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-stone-700 hover:bg-emerald-50 hover:text-emeraldDeep font-semibold" data-i18n="nav_gallery">Gallery</a>
+            <a href="contact.html" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-stone-700 hover:bg-emerald-50 hover:text-emeraldDeep font-semibold" data-i18n="nav_contact">Contact</a>
+        </div>
+    </header>
+    </div><!-- /#site-top -->
+
+    
+<main id="main">
+<section class="relative hero-photo text-white overflow-hidden"><div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <nav class="text-xs sm:text-sm text-amber-300/90 mb-3" aria-label="Breadcrumb"><a href="index.html" class="hover:text-white" data-i18n="nav_home">Home</a> <span class="mx-1">/</span> <span data-i18n="nav_about">About</span></nav>
+        <h1 class="text-3xl sm:text-5xl font-bold tracking-tight" data-i18n="nav_about">About</h1></div></section>
+<section id="about" class="py-16 sm:py-24 islamic-pattern-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Visual Collage -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white">
+                        <img loading="lazy" 
+                            src="photos/khanqah.webp"
+                            alt="Khanqah-e-Hussaini, Jalore Sharif" 
+                            class="w-full h-80 sm:h-96 object-cover"
+                        >
+                        <div class="absolute bottom-4 start-4 end-4 bg-emeraldDeep/95 text-white p-4 rounded-2xl backdrop-blur-sm border border-amber-400/30">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-dove text-amber-400 text-2xl"></i>
+                                <div>
+                                    <p class="font-bold text-sm sm:text-base" data-i18n="about_img_badge_title">Communal Harmony & Brotherhood</p>
+                                    <p class="text-xs text-stone-300" data-i18n="about_img_badge_sub">Uniting hearts across Jalore & Rajasthan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Authentic Narrative -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-amber-700 font-bold text-xs sm:text-sm uppercase tracking-wider bg-amber-100/80 px-3.5 py-1.5 rounded-full">
+                        <i class="fa-solid fa-sparkles"></i>
+                        <span data-i18n="about_kicker">About Our Spiritual Center</span>
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl font-bold text-emeraldDeep leading-tight" data-i18n="about_title">
+                        Khanqah-e-Hussaini & Panjtan Pak Seva Samiti, Jalore
+                    </h2>
+
+                    <p class="text-stone-700 text-base sm:text-lg leading-relaxed" data-i18n="about_p1">
+                        Situated in the historic city of Jalore, Rajasthan, Khanqah-e-Hussaini (Jalore Sharif) is a revered spiritual and Sufi sanctuary dedicated to the timeless values of truth, compassion, peace, and selfless service to humanity.
+                    </p>
+
+                    <p class="text-stone-600 text-base leading-relaxed" data-i18n="about_p2">
+                        Deeply rooted in the Chishti and Hussaini spiritual traditions, the Khanqah hosts grand annual Mehfil-e-Qawwali congregations in loving tribute to Hazrat Maula Ali (A.S.) and Hazrat Khwaja Moinuddin Hasan Chishti (Gharib Nawaz) of Ajmer Sharif. These sacred gatherings bring together devotees and neighbors from every walk of life, nurturing communal harmony and spiritual unity.
+                    </p>
+
+                    <p class="text-stone-600 text-base leading-relaxed" data-i18n="about_p3">
+                        Alongside spiritual awakening, Panjtan Pak Seva Samiti, Jalore spearheads year-round humanitarian initiatives—operating community Langar kitchens, supporting underprivileged families, offering family counseling, and preserving classical Islamic and Sufi heritage.
+                    </p>
+
+                    <!-- Key Pillars Mini Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="bg-white p-4 rounded-2xl border border-stone-200 shadow-sm flex items-start gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emeraldDeep flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-handshake-angle"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-emeraldDeep text-sm sm:text-base" data-i18n="about_pillar1_t">Unity & Interfaith Peace</h4>
+                                <p class="text-xs sm:text-sm text-stone-600 mt-0.5" data-i18n="about_pillar1_d">Welcoming all seekers with love, respect, and hospitality.</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl border border-stone-200 shadow-sm flex items-start gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-emeraldDeep text-sm sm:text-base" data-i18n="about_pillar2_t">Service to Humanity (Khidmat)</h4>
+                                <p class="text-xs sm:text-sm text-stone-600 mt-0.5" data-i18n="about_pillar2_d">Translating Sufi devotion into tangible social welfare in Jalore.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+<section id="guide" class="py-16 sm:py-24 guide-bg border-y border-stone-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="inline-block text-amber-700 font-bold text-xs sm:text-sm uppercase tracking-wider bg-amber-100/80 px-4 py-1 rounded-full" data-i18n="guide_kicker">Our Spiritual Guide</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-emeraldDeep leading-tight" data-i18n="guide_name">Hazrat Riyaz Khan Hussaini</h2>
+                    <p class="text-stone-600 leading-relaxed" data-i18n="guide_p">Spiritual guidance and leadership at Khanqah-e-Hussaini, Jalore Sharif.</p>
+                    <!-- TODO (client): add a short biography here -->
+                    <a href="contact.html" class="inline-flex items-center gap-2 bg-emeraldDeep hover:bg-emeraldDark text-white font-semibold px-6 py-3 rounded-full transition"><i class="fa-solid fa-envelope"></i><span data-i18n="nav_contact">Contact</span></a>
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-2 gap-4 sm:gap-6">
+                    <figure class="sufi-arch overflow-hidden border-4 border-white shadow-xl aspect-[3/4] bg-emeraldDeep"><img src="photos/dr%20riyaz.webp" alt="Hazrat Riyaz Khan Hussaini" loading="lazy" class="w-full h-full object-cover object-top hover:scale-105 transition duration-700"></figure>
+                    <figure class="sufi-arch overflow-hidden border-4 border-white shadow-xl aspect-[3/4] bg-emeraldDeep sm:mt-10"><img src="photos/dr%20riyaz2.webp" alt="Hazrat Riyaz Khan Hussaini" loading="lazy" class="w-full h-full object-cover object-top hover:scale-105 transition duration-700"></figure>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="bg-emeraldDark text-stone-300 pt-14 pb-8 border-t-4 border-amber-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-emerald-800">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img src="photos/logo-768x258.png" alt="Khanqah-e-Hussaini" class="h-12 w-auto bg-white/95 rounded-xl px-2 py-1" loading="lazy">
+                        <span class="text-xl font-bold text-white" data-i18n="brand_name">Khanqah-e-Hussaini</span>
+                    </div>
+                    <p class="text-sm text-stone-300 leading-relaxed" data-i18n="footer_about">
+                        A sanctuary of Sufi spirituality, communal peace, and humanitarian service in Jalore Sharif, Rajasthan — serving humanity through Panjtan Pak Seva Samiti.
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4" data-i18n="footer_links_title">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="about.html" class="hover:text-amber-400 transition" data-i18n="nav_about">About</a></li>
+                        <li><a href="index.html#timings" class="hover:text-amber-400 transition" data-i18n="nav_timings">Prayer Timings</a></li>
+                        <li><a href="index.html#services" class="hover:text-amber-400 transition" data-i18n="nav_services">Services</a></li>
+                        <li><a href="programs.html" class="hover:text-amber-400 transition" data-i18n="nav_programs">Programs & Events</a></li>
+                        <li><a href="gallery.html" class="hover:text-amber-400 transition" data-i18n="nav_gallery">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Sacred Programs -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4" data-i18n="footer_prog_title">Annual Gatherings</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="programs.html" class="hover:text-amber-400 transition" data-i18n="ev1_title">Grand Mehfil-e-Qawwali</a></li>
+                        <li><a href="programs.html" class="hover:text-amber-400 transition" data-i18n="ev2_title">Moharram & Majlis-e-Hussain</a></li>
+                        <li><a href="programs.html" class="hover:text-amber-400 transition" data-i18n="ev3_title">Eid Milad-un-Nabi (ﷺ)</a></li>
+                        <li><a href="programs.html" class="hover:text-amber-400 transition" data-i18n="ev4_title">Ramadan Iftar & Langar</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact Summary -->
+                <div class="space-y-3 text-sm">
+                    <h4 class="text-white font-bold text-base mb-4" data-i18n="footer_contact_title">Jalore Sharif Office</h4>
+                    <p class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+                        <span data-i18n="cont_addr_val">Suncity Colony, Near KGN Colony, Behind Oil Mill, Keshavna Road, Jalore, Rajasthan</span>
+                    </p>
+                    <p class="flex items-center gap-2.5" dir="ltr">
+                        <i class="fa-solid fa-phone text-amber-400"></i>
+                        <a href="tel:01169320151" class="hover:text-amber-400">011-69320151</a>
+                    </p>
+                    <p class="flex items-center gap-2.5" dir="ltr">
+                        <i class="fa-solid fa-envelope text-amber-400"></i>
+                        <a href="mailto:care@khanqahehussaini.org" class="hover:text-amber-400">care@khanqahehussaini.org</a>
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
+                <p data-i18n="footer_copy">
+                    © 2026 Khanqah-e-Hussaini (Jalore Sharif) & Panjtan Pak Seva Samiti, Jalore. All Rights Reserved.
+                </p>
+                <p class="text-amber-400/90 font-medium" data-i18n="footer_motto">
+                    Truth • Justice • Hope • Peace
+                </p>
+            </div>
+        </div>
+    </footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
