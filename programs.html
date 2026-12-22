@@ -60,6 +60,20 @@
         .prog-art { background: linear-gradient(135deg, rgba(2,44,34,.92), rgba(6,78,59,.85)), url("photos/pattern-1.png"); background-size: cover, 220px; }
         .guide-bg { background: linear-gradient(180deg, rgba(250,248,245,.94), rgba(250,248,245,.94)), url("photos/pattern-1.png"); background-size: cover, 260px; }
         .hero-photo { background-image: linear-gradient(135deg, rgba(2,44,34,.93), rgba(6,78,59,.88) 55%, rgba(4,120,87,.80)), url("photos/backgroud-photo.webp"); background-size: cover; background-position: center; }
+        @keyframes program-card-enter {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .program-card { animation: program-card-enter .6s ease both; }
+        .program-card:nth-child(2) { animation-delay: .08s; }
+        .program-card:nth-child(3) { animation-delay: .16s; }
+        .program-card:nth-child(4) { animation-delay: .24s; }
+        .program-card__image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .65s ease; }
+        .program-card:hover .program-card__image { transform: scale(1.05); }
+        @media (prefers-reduced-motion: reduce) {
+            .program-card { animation: none; }
+            .program-card__image { transition: none; }
+        }
         /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
@@ -211,7 +225,7 @@
                         Signature Programs & Annual Events
                     </h2>
                     <p class="text-stone-600 text-base" data-i18n="prog_subtitle">
-                        Join our year-round spiritual gatherings, Urs commemorations, and community initiatives at Jalore Sharif.
+                        Explore the Khanqah's spiritual and community gatherings. Dates and participation details may vary; contact us for the latest schedule.
                     </p>
                 </div>
 
@@ -237,8 +251,8 @@
                 
                 <!-- Event 1: Annual Mehfil-e-Qawwali -->
                 <div data-category="sufi" class="program-card bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col sm:flex-row">
-                    <div class="sm:w-2/5 relative min-h-[210px]">
-                        <div class="prog-art absolute inset-0 flex items-center justify-center" role="img" aria-hidden="true"><i class="fa-solid fa-music text-5xl text-amber-300/90"></i></div>
+                    <div class="sm:w-2/5 relative min-h-[210px] overflow-hidden bg-emeraldDeep">
+                        <img src="photos/dr%20riyaz2.webp" alt="Devotional gathering at Khanqah-e-Hussaini" data-i18n-alt="ev1_image_alt" class="program-card__image" loading="lazy" decoding="async">
                         <span class="absolute top-3 start-3 bg-amber-500 text-emerald-950 text-xs font-bold px-3 py-1 rounded-full shadow" data-i18n="ev1_badge">
                             Annual Urs & Mehfil
                         </span>
@@ -266,8 +280,8 @@
 
                 <!-- Event 2: Moharram Commemoration & Majlis -->
                 <div data-category="festivals" class="program-card bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col sm:flex-row">
-                    <div class="sm:w-2/5 relative min-h-[210px]">
-                        <div class="prog-art absolute inset-0 flex items-center justify-center" role="img" aria-hidden="true"><i class="fa-solid fa-moon text-5xl text-amber-300/90"></i></div>
+                    <div class="sm:w-2/5 relative min-h-[210px] overflow-hidden bg-emeraldDeep">
+                        <img src="photos/khanqah.webp" alt="Floral devotional display at the Khanqah" data-i18n-alt="ev2_image_alt" class="program-card__image" loading="lazy" decoding="async">
                         <span class="absolute top-3 start-3 bg-emeraldDeep text-amber-300 text-xs font-bold px-3 py-1 rounded-full shadow" data-i18n="ev2_badge">
                             Ashra-e-Moharram
                         </span>
@@ -295,8 +309,8 @@
 
                 <!-- Event 3: Eid Milad-un-Nabi -->
                 <div data-category="festivals" class="program-card bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col sm:flex-row">
-                    <div class="sm:w-2/5 relative min-h-[210px]">
-                        <div class="prog-art absolute inset-0 flex items-center justify-center" role="img" aria-hidden="true"><i class="fa-solid fa-star-and-crescent text-5xl text-amber-300/90"></i></div>
+                    <div class="sm:w-2/5 relative min-h-[210px] overflow-hidden bg-emeraldDeep">
+                        <img src="photos/backgroud-photo.webp" alt="Khanqah-e-Hussaini building in Jalore" data-i18n-alt="ev3_image_alt" class="program-card__image" loading="lazy" decoding="async">
                         <span class="absolute top-3 start-3 bg-amber-500 text-emerald-950 text-xs font-bold px-3 py-1 rounded-full shadow" data-i18n="ev3_badge">
                             Rabi-ul-Awwal
                         </span>
@@ -324,8 +338,8 @@
 
                 <!-- Event 4: Ramadan Vigils & Iftar Drives -->
                 <div data-category="community" class="program-card bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col sm:flex-row">
-                    <div class="sm:w-2/5 relative min-h-[210px]">
-                        <div class="prog-art absolute inset-0 flex items-center justify-center" role="img" aria-hidden="true"><i class="fa-solid fa-bowl-rice text-5xl text-amber-300/90"></i></div>
+                    <div class="sm:w-2/5 relative min-h-[210px] overflow-hidden bg-emeraldDeep">
+                        <img src="photos/dr%20riyaz.webp" alt="A Khanqah attendee in traditional attire" data-i18n-alt="ev4_image_alt" class="program-card__image" loading="lazy" decoding="async">
                         <span class="absolute top-3 start-3 bg-emeraldDeep text-amber-300 text-xs font-bold px-3 py-1 rounded-full shadow" data-i18n="ev4_badge">
                             Holy Month of Ramadan
                         </span>

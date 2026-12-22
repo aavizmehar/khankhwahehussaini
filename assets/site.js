@@ -23,7 +23,12 @@
                 hero_subtitle: "Sanctuary of Sufi Devotion, Peace & Humanity",
                 hero_quote: "“The sad people in the universe are so many, yet through faith, remembrance, and selfless devotion, the soul journeys from peace to eternal peace.”",
                 hero_cta_programs: "Explore Programs",
-                hero_cta_donate: "Support & Donate",
+                hero_cta_donate: "Support Our Work",
+                home_cta_kicker: "Be part of the service",
+                home_cta_title: "Help nurture a stronger, more connected community",
+                home_cta_desc: "Support the spiritual and community work of Khanqah-e-Hussaini and Panjtan Pak Seva Samiti in Jalore. Contact us to learn about current needs and ways to contribute.",
+                home_cta_support: "Support the Khanqah",
+                home_cta_contact: "Contact our team",
                 hero_card_org: "Managed & Served By",
                 hero_card_samiti: "Panjtan Pak Seva Samiti, Jalore",
                 hero_card_desc: "Spreading the message of Ahl-e-Bayt, Khwaja Gharib Nawaz & Universal Brotherhood",
@@ -76,7 +81,7 @@
 
                 prog_kicker: "Sacred Calendar",
                 prog_title: "Signature Programs & Annual Events",
-                prog_subtitle: "Join our year-round spiritual gatherings, Urs commemorations, and community initiatives at Jalore Sharif.",
+                prog_subtitle: "Explore the Khanqah's spiritual and community gatherings. Dates and participation details may vary; contact us for the latest schedule.",
                 filter_all: "All Events",
                 filter_sufi: "Sufi Gatherings",
                 filter_festivals: "Sacred Days",
@@ -85,22 +90,26 @@
                 ev1_badge: "Annual Urs & Mehfil",
                 ev1_title: "Grand Mehfil-e-Qawwali (Jalore Sharif)",
                 ev1_desc: "An enchanting night of Sufi Kalaam and spiritual devotion held in honor of Hazrat Maula Ali (A.S.) and Hazrat Khwaja Gharib Nawaz (R.A.), featuring renowned Qawwals and guests from across Rajasthan.",
+                ev1_image_alt: "Devotional gathering at Khanqah-e-Hussaini",
                 ev_loc_jalore: "Khanqah Courtyard, Jalore",
                 ev_sponsor: "Sponsor / Participate",
 
                 ev2_badge: "Ashra-e-Moharram",
                 ev2_title: "Moharram Commemoration & Majlis-e-Hussain",
                 ev2_desc: "Solemn gatherings remembering the supreme sacrifice of Hazrat Imam Hussain (A.S.) and the martyrs of Karbala for truth and justice, accompanied by Sabeel-e-Hussain and community Langar.",
+                ev2_image_alt: "Floral devotional display at the Khanqah",
                 ev2_tag: "Sabeel & Niyaz-e-Hussain",
 
                 ev3_badge: "Rabi-ul-Awwal",
                 ev3_title: "Jashn-e-Eid Milad-un-Nabi (ﷺ)",
                 ev3_desc: "Joyous Mehfil-e-Milad, Seerat-un-Nabi conferences, Durood-o-Salaam gatherings, illumination of the Khanqah, and distribution of sweets and gifts to children and families.",
+                ev3_image_alt: "Khanqah-e-Hussaini building in Jalore",
                 ev3_tag: "Seerat & Durood Gathering",
 
                 ev4_badge: "Holy Month of Ramadan",
                 ev4_title: "Ramadan Night Vigils & Community Iftar",
                 ev4_desc: "Daily community Iftar Dastarkhwan, Taraweeh prayers, Shab-e-Qadr night vigils, and Ramadan ration kits distributed to needy households across Jalore district.",
+                ev4_image_alt: "A Khanqah attendee in traditional attire",
                 ev4_tag: "Daily Iftar & Ration Kits",
 
                 gal_kicker: "Visuals & Recordings",
@@ -195,7 +204,12 @@
                 hero_subtitle: "सूफ़ी भक्ति, शांति और मानवता का पावन केंद्र",
                 hero_quote: "“इस कायनात में दुखी लोग बहुत हैं, लेकिन ईमान, ज़िक्र और निस्वार्थ भक्ति के माध्यम से रूह शांति से अनंत शांति की ओर यात्रा करती है।”",
                 hero_cta_programs: "कार्यक्रम देखें",
-                hero_cta_donate: "सेवा व सहयोग करें",
+                hero_cta_donate: "सेवा कार्यों में सहयोग करें",
+                home_cta_kicker: "सेवा के इस सफ़र में साथ दें",
+                home_cta_title: "एक मज़बूत और एकजुट समुदाय के निर्माण में सहयोग करें",
+                home_cta_desc: "जालोर में ख़ानक़ाह-ए-हुसैनी और पंजतन पाक सेवा समिति के रूहानी एवं सामुदायिक कार्यों में सहयोग करें। वर्तमान ज़रूरतों और योगदान के तरीकों की जानकारी के लिए हमसे संपर्क करें।",
+                home_cta_support: "ख़ानक़ाह के कार्यों में सहयोग करें",
+                home_cta_contact: "हमारी टीम से संपर्क करें",
                 hero_card_org: "संचालन एवं जनसेवा",
                 hero_card_samiti: "पंजतन पाक सेवा समिति, जालोर",
                 hero_card_desc: "अहले-बैत, ख़्वाजा ग़रीब नवाज़ और विश्व बंधुत्व के संदेश का प्रसार",
@@ -248,7 +262,7 @@
 
                 prog_kicker: "पावन कैलेंडर",
                 prog_title: "प्रमुख कार्यक्रम एवं वार्षिक आयोजन",
-                prog_subtitle: "जालोर शरीफ़ में वर्ष भर आयोजित होने वाली आध्यात्मिक महफ़िलों, उर्स और जनसेवा अभियानों में शामिल हों।",
+                prog_subtitle: "ख़ानक़ाह की रूहानी और सामुदायिक महफ़िलों के बारे में जानें। तारीख़ें और कार्यक्रम की जानकारी बदल सकती है; ताज़ा सूची के लिए संपर्क करें।",
                 filter_all: "सभी कार्यक्रम",
                 filter_sufi: "सूफ़ी महफ़िलें",
                 filter_festivals: "पावन पर्व",
@@ -257,22 +271,26 @@
                 ev1_badge: "वार्षिक उर्स व महफ़िल",
                 ev1_title: "भव्य महफ़िल-ए-क़व्वाली (जालोर शरीफ़)",
                 ev1_desc: "हज़रत मौला अली (अ.स.) और हज़रत ख़्वाजा ग़रीब नवाज़ (र.अ.) की शान में आयोजित सूफ़ी कलाम और रूहानी भक्ति की एक यादगार रात, जिसमें राजस्थान भर के प्रसिद्ध क़व्वाल शिरकत करते हैं।",
+                ev1_image_alt: "ख़ानक़ाह-ए-हुसैनी में रूहानी महफ़िल",
                 ev_loc_jalore: "ख़ानक़ाह प्रांगण, जालोर",
                 ev_sponsor: "सहयोग / भागीदारी करें",
 
                 ev2_badge: "अशरा-ए-मोहर्रम",
                 ev2_title: "मोहर्रम स्मरण एवं मजलिस-ए-हुसैन",
                 ev2_desc: "सत्य और न्याय के लिए हज़रत इमाम हुसैन (अ.स.) और कर्बला के शहीदों की महान क़ुर्बानी की याद में मजलिसें, सबील-ए-हुसैन और सामुदायिक लंगर।",
+                ev2_image_alt: "ख़ानक़ाह में फूलों से सजी धार्मिक सजावट",
                 ev2_tag: "सबील व नियाज़-ए-हुसैन",
 
                 ev3_badge: "रबी-उल-अव्वल",
                 ev3_title: "जश्न-ए-ईद मिलाद-उन-नबी (ﷺ)",
                 ev3_desc: "महफ़िल-ए-मिलाद, सीरत-उन-नबी कॉन्फ़्रेंस, दुरूद-ओ-सलाम की महफ़िलें, ख़ानक़ाह की रोशनी और बच्चों व परिवारों में मिठाई वितरण।",
+                ev3_image_alt: "जालोर में ख़ानक़ाह-ए-हुसैनी की इमारत",
                 ev3_tag: "सीरत व दुरूद महफ़िल",
 
                 ev4_badge: "पवित्र रमज़ान माह",
                 ev4_title: "रमज़ान रात्रि इबादत व सामूहिक इफ़्तार",
                 ev4_desc: "दैनिक सामूहिक इफ़्तार दस्तरख़्वान, तरावीह, शब-ए-क़द्र की इबादत और जालोर ज़िले के ज़रूरतमंद परिवारों को रमज़ान राशन किट वितरण।",
+                ev4_image_alt: "ख़ानक़ाह में पारंपरिक पोशाक पहने एक व्यक्ति",
                 ev4_tag: "दैनिक इफ़्तार व राशन किट",
 
                 gal_kicker: "झलकियां व रिकॉर्डिंग",
@@ -367,7 +385,12 @@
                 hero_subtitle: "تصوف، روحانی سکون اور انسانیت کی خدمت کا مقدس مرکز",
                 hero_quote: "”کائنات میں غمزدہ انسان بہت ہیں، مگر ایمان، ذکرِ الٰہی اور بے لوث عقیدت کے ذریعے روح سکون سے ابدی سکون کی طرف سفر کرتی ہے۔“",
                 hero_cta_programs: "پروگرام دیکھیں",
-                hero_cta_donate: "خدمت و تعاون کریں",
+                hero_cta_donate: "خدمت کے کاموں میں تعاون کریں",
+                home_cta_kicker: "خدمت کے اس سفر میں ساتھ دیں",
+                home_cta_title: "ایک مضبوط اور متحد برادری کے فروغ میں اپنا حصہ ڈالیں",
+                home_cta_desc: "جالور میں خانقاہِ حسینی اور پنجتن پاک سیوا سمیتی کے روحانی اور سماجی کاموں میں تعاون کریں۔ موجودہ ضروریات اور تعاون کے طریقوں کے بارے میں جاننے کے لیے ہم سے رابطہ کریں۔",
+                home_cta_support: "خانقاہ کی مدد کریں",
+                home_cta_contact: "ہماری ٹیم سے رابطہ کریں",
                 hero_card_org: "زیرِ اہتمام و خدمت",
                 hero_card_samiti: "پنجتن پاک سیوا سمیتی، جالور",
                 hero_card_desc: "اہلِ بیتؑ، خواجہ غریب نوازؒ اور عالمی بھائی چارے کے پیغام کی اشاعت",
@@ -420,7 +443,7 @@
 
                 prog_kicker: "مقدس تقویم",
                 prog_title: "اہم پروگرام اور سالانہ تقریبات",
-                prog_subtitle: "جالور شریف میں سال بھر منعقد ہونے والی روحانی محافل، عرس اور فلاحی سرگرمیوں میں شریک ہوں۔",
+                prog_subtitle: "خانقاہ کی روحانی اور سماجی محافل کے بارے میں جانیں۔ تاریخیں اور شرکت کی تفصیلات بدل سکتی ہیں؛ تازہ شیڈول کے لیے رابطہ کریں۔",
                 filter_all: "تمام پروگرام",
                 filter_sufi: "صوفی محافل",
                 filter_festivals: "مقدس ایام",
@@ -429,22 +452,26 @@
                 ev1_badge: "سالانہ عرس و محفل",
                 ev1_title: "عظیم الشان محفلِ قوالی (جالور شریف)",
                 ev1_desc: "حضرت مولا علیؑ اور حضرت خواجہ غریب نوازؒ کی شان میں صوفیانہ کلام اور روحانی عقیدت کی ایک یادگار شب، جس میں راجستھان بھر کے نامور قوال حضرات شریک ہوتے ہیں۔",
+                ev1_image_alt: "خانقاہِ حسینی میں روحانی محفل",
                 ev_loc_jalore: "صحنِ خانقاہ، جالور",
                 ev_sponsor: "تعاون / شرکت کریں",
 
                 ev2_badge: "عشرہ محرم الحرام",
                 ev2_title: "ذکرِ شہدائے کربلا اور مجالسِ حسینؑ",
                 ev2_desc: "حق و انصاف کی سربلندی کے لیے حضرت امام حسینؑ اور شہدائے کربلا کی عظیم قربانی کی یاد میں مجالسِ عزا، سبیلِ حسینؑ اور لنگرِ عام۔",
+                ev2_image_alt: "خانقاہ میں پھولوں سے سجی مذہبی آرائش",
                 ev2_tag: "سبیل و نیازِ حسینؑ",
 
                 ev3_badge: "ربیع الاول",
                 ev3_title: "جشنِ عید میلاد النبی (ﷺ)",
                 ev3_desc: "محفلِ میلاد، سیرت النبیﷺ کانفرنس، درود و سلام کی محافل، خانقاہ کی چراغاں اور بچوں و خاندانوں میں شیرینی کی تقسیم۔",
+                ev3_image_alt: "جالور میں خانقاہِ حسینی کی عمارت",
                 ev3_tag: "محفلِ سیرت و درود",
 
                 ev4_badge: "ماہِ مبارک رمضان",
                 ev4_title: "شب بیداری رمضان اور اجتماعی افطار",
                 ev4_desc: "روزانہ اجتماعی افطار دسترخوان، نمازِ تراویح، شبِ قدر کی عبادات اور ضلع جالور کے مستحق گھرانوں میں رمضان راشن کٹس کی تقسیم۔",
+                ev4_image_alt: "خانقاہ میں روایتی لباس پہنے ایک شخص",
                 ev4_tag: "روزانہ افطار و راشن کٹس",
 
                 gal_kicker: "جھلکیاں اور ریکارڈنگز",
@@ -572,6 +599,12 @@
                 const key = el.getAttribute('data-i18n');
                 if (dict[key]) {
                     el.textContent = dict[key];
+                }
+            });
+            document.querySelectorAll('img[data-i18n-alt]').forEach(img => {
+                const key = img.getAttribute('data-i18n-alt');
+                if (dict[key]) {
+                    img.setAttribute('alt', dict[key]);
                 }
             });
 
